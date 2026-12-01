@@ -1,0 +1,5 @@
+# Netlify Reverse Proxy for Synergytop Form API (prevents CORS on mobile and web)
+/synergy-proxy/*  https://testapi.synergytop.com/:splat  200!
+
+# Single Page App routing fallback
+/*  /index.html  200
