@@ -1,0 +1,10 @@
+[[redirects]]
+  from = "/synergy-proxy/*"
+  to = "https://testapi.synergytop.com/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
